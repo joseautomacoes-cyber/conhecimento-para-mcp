@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cafe-filtrado": {
+      "command": "node",
+      "args": ["src/stdio.ts"]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "publico": "quem já faz café em casa e quer acertar sempre",
+  "itens": [
+    { "id": "o-que-da-para-aprender", "conhecimento": "Visão geral dos conceitos do curso", "origem": "todas as aulas", "destino": "ensinar", "tool": "listar_conceitos", "motivo": "A pessoa quer saber o que existe antes de perguntar." },
+    { "id": "explicar-conceitos", "conhecimento": "Proporção, extração, moagem, temperatura e pré-infusão", "origem": "todas as aulas", "destino": "ensinar", "tool": "buscar_conceitos", "motivo": "Pede entendimento, e a resposta muda com o nível da pessoa." },
+    { "id": "ordem-das-aulas", "conhecimento": "Por onde começar e qual aula assistir", "origem": "programa do curso", "destino": "ensinar", "tool": "listar_aulas", "motivo": "Orienta o estudo sem abrir o conteúdo inteiro." },
+    { "id": "exemplos-ditos-em-aula", "conhecimento": "Comparações e histórias contadas na aula", "origem": "transcrições", "destino": "ensinar", "tool": "buscar_transcricao_aula", "motivo": "O valor está na fala original e no minuto do vídeo." },
+    { "id": "receita", "conhecimento": "Quanto café e quanta água usar", "origem": "aula 1, 01:20", "destino": "agir", "tool": "calcular_receita", "efeito": "leitura", "motivo": "Com as mesmas entradas a resposta é sempre a mesma." },
+    { "id": "corrigir-o-sabor", "conhecimento": "O que mudar quando o café sai ruim", "origem": "aula 2, 02:25", "destino": "agir", "tool": "ajustar_preparo", "efeito": "leitura", "motivo": "É uma regra de decisão com poucos casos." },
+    { "id": "uma-mudanca-por-vez", "conhecimento": "Propor só uma mudança e perguntar o resultado", "origem": "aula 2, 03:15", "destino": "orientar", "motivo": "É o jeito de ensinar. Vale para toda conversa." },
+    { "id": "contatos-de-fornecedores", "conhecimento": "Lista de torrefações e preços", "origem": "planilha da autora", "destino": "fora", "motivo": "É informação particular e muda toda semana." }
+  ]
+}
