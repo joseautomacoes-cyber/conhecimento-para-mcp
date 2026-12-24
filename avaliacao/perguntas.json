@@ -1,12 +1,14 @@
 [
-  { "pergunta": "Meu café ficou azedo, o que eu mudo?", "tool": "ajustar_preparo", "argumentos": { "defeito": "azedo" }, "deve_conter": "mais fina" },
-  { "pergunta": "Quero fazer café para 4 pessoas, quanto eu uso?", "tool": "calcular_receita", "argumentos": { "xicaras": 4 }, "deve_conter": "50 g" },
-  { "pergunta": "Por que o café fica amargo?", "tool": "buscar_conceitos", "argumentos": { "consulta": "por que café amargo" }, "deve_conter": "id: extracao" },
-  { "pergunta": "Para que serve molhar o pó antes?", "tool": "buscar_conceitos", "argumentos": { "consulta": "molhar o pó antes" }, "deve_conter": "id: pre-infusao" },
-  { "pergunta": "Qual a temperatura certa da água?", "tool": "buscar_conceitos", "argumentos": { "consulta": "temperatura água" }, "deve_conter": "90 e 96" },
-  { "pergunta": "Em que aula fala do saquinho de chá?", "tool": "buscar_transcricao_aula", "argumentos": { "consulta": "saquinho de chá" }, "deve_conter": "01:30" },
-  { "pergunta": "Por que não posso usar colher para medir?", "tool": "buscar_transcricao_aula", "argumentos": { "consulta": "colher medir pesar" }, "deve_conter": "00:35" },
+  { "pergunta": "Meu café ficou azedo, o que eu mudo?", "tool": "ajustar_preparo", "argumentos": {"defeito": "azedo"}, "deve_conter": "mais fina" },
+  { "pergunta": "Meu café está sem gosto, parece água.", "tool": "ajustar_preparo", "argumentos": {"defeito": "aguado"}, "deve_conter": "mais café" },
+  { "pergunta": "O pó não fez bolha nenhuma, é normal?", "tool": "buscar_conceitos", "argumentos": {"consulta": "pó não borbulha bolha"}, "deve_conter": "já está velho" },
+  { "pergunta": "Quero fazer café para 4 pessoas, quanto eu uso?", "tool": "calcular_receita", "argumentos": {"xicaras": 4}, "deve_conter": "50 g" },
+  { "pergunta": "Por que o café fica amargo?", "tool": "buscar_conceitos", "argumentos": {"consulta": "por que café amargo"}, "deve_conter": "id: extracao" },
+  { "pergunta": "Para que serve molhar o pó antes?", "tool": "buscar_conceitos", "argumentos": {"consulta": "molhar o pó antes"}, "deve_conter": "id: pre-infusao" },
+  { "pergunta": "Qual a temperatura certa da água?", "tool": "buscar_conceitos", "argumentos": {"consulta": "temperatura água"}, "deve_conter": "90 e 96" },
+  { "pergunta": "Em que aula fala do saquinho de chá?", "tool": "buscar_transcricao_aula", "argumentos": {"consulta": "saquinho de chá"}, "deve_conter": "01:30" },
+  { "pergunta": "Por que não posso usar colher para medir?", "tool": "buscar_transcricao_aula", "argumentos": {"consulta": "colher medir pesar"}, "deve_conter": "00:35" },
   { "pergunta": "Por onde eu começo o curso?", "tool": "listar_aulas", "argumentos": {}, "deve_conter": "1. Medir antes de coar" },
   { "pergunta": "O que dá para aprender aqui?", "tool": "listar_conceitos", "argumentos": {}, "deve_conter": "Pré-infusão" },
-  { "pergunta": "Como faço espresso na máquina?", "tool": "buscar_conceitos", "argumentos": { "consulta": "espresso máquina" }, "deve_conter": "Nenhum conceito" }
+  { "pergunta": "Como faço espresso na máquina?", "tool": "buscar_conceitos", "argumentos": {"consulta": "espresso máquina"}, "deve_conter": "Nenhum conceito" }
 ]

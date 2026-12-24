@@ -47,7 +47,7 @@ export function registrarEnsino(servidor: McpServer, { conceitos, aulas }: Conte
     {
       title: 'Buscar conceitos',
       description:
-        'Procura os conceitos que respondem uma dúvida e devolve a explicação completa de cada um, com as aulas em que aparece. Use sempre que a pessoa perguntar "o que é", "por que" ou "como funciona". Para saber em que momento da aula algo foi dito, use buscar_transcricao_aula.',
+        'Procura os conceitos que respondem uma dúvida e devolve a explicação completa de cada um, com as aulas em que aparece. Use sempre que a pessoa perguntar "o que é", "por que" ou "como funciona". Se ela reclamar de um resultado, comece pela tool de ação. Para saber em que momento da aula algo foi dito, use buscar_transcricao_aula.',
       inputSchema: z.object({
         consulta: z.string().min(2).describe('A dúvida em palavras-chave, por exemplo "café amargo moagem".'),
         limite: limite(3, 5),
